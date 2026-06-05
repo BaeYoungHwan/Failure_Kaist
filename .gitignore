@@ -48,3 +48,6 @@ docs/ref/session-state.md
 # AI-readiness 스킬 생성 결과물 (로컬 전용)
 docs/ai-readiness-map.html
 docs/ai-readiness-score.json
+
+# Claude Code 하네스 내부 스크립트
+.claude/skills/
